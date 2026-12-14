@@ -1,6 +1,6 @@
 # Hi, I'm Ioannis 👋
 
-I'm a Junior Java Backend Developer based in Braunschweig, Germany.
+I'm a Java Backend Developer based in Braunschweig, Germany.
 
 I focus on building backend applications with Java, Spring Boot, REST APIs, PostgreSQL, and clean project structure. I also have experience with AI-related data evaluation, where I review German-language content, follow project guidelines, and support the improvement of AI model outputs.
 
